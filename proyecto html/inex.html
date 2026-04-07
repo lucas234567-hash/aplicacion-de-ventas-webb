@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Productos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 20px;
+    }
+    .producto {
+      background-color: #fff;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      padding: 15px;
+      margin-bottom: 20px;
+      width: 300px;
+    }
+    .producto h2 {
+      margin-top: 0;
+      color: #333;
+    }
+    .precio {
+      font-size: 18px;
+      color: #e63946;
+      font-weight: bold;
+    }
+    .descripcion {
+      font-size: 14px;
+      color: #555;
+    }
+    .producto img {
+      max-width: 100%;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Catálogo de Productos</h1>
+
+  <div class="producto">
+    <img src="https://tse3.mm.bing.net/th/id/OIP.K0CpwkiKm7BLsW2otMarOQHaGu?pid=Api&P=0&h=180/imagen-producto,jpgs" alt="Producto 1">
+    <h2>Producto 1</h2>
+    <p class="precio">$95.000</p>
+    <p class="descripcion">Este es un producto de alta calidad, ideal para uso diario.</p>
+  <button onclick="registrarCompra('Producto 1')">Comprar</button>
+  </div>
+
+  <div class="producto">
+    <img src="termo de agua.jpg" alt="Producto 2">
+    <h2>Producto 2</h2>
+    <p class="precio">$40.000</p>
+    <p class="descripcion">termo de agua, dura asta 24 horas.</p>
+  <button onclick="registrarCompra('Producto 1')">Comprar</button>
+  </div>
+
+  <div class="producto">
+    <img src="mate.jpg" alt="producto3"s
+    <h2>producto 3</h2>
+    <p class="precio">$20.000</p>
+    <p class="descripcion">Una opción económica sin perder funcionalidad.mate y termo junto.</p>
+  <button onclick="registrarCompra('Producto 1')">Comprar</button>
+  </div>
+
+ <script>
+    function registrarCompra(producto) {
+      // Recuperar compras previas
+      let compras = JSON.parse(localStorage.getItem("compras")) || {};
+
+      // Sumar cantidad
+      compras[producto] = (compras[producto] || 0) + 1;
+
+      // Guardar en localStorage
+      localStorage.setItem("compras", JSON.stringify(compras));
+
+      alert("Has comprado: " + producto);
+    }
+  </script>
+  

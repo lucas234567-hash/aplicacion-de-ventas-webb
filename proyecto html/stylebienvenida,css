@@ -1,0 +1,37 @@
+/* style.css */
+
+/* Fondo general */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #a8edea, #83c5be); /* celeste y verde pastel */
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Contenedor */
+.container {
+  background-color: #ffffff; /* blanco */
+  padding: 50px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  text-align: center;
+  width: 400px;
+}
+
+/* Título */
+h1 {
+  color: #006d77; /* verde pastel más oscuro */
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* Mensaje */
+.bienvenida {
+  font-size: 18px;
+  color: #0096c7; /* celeste más intenso */
+  margin-top: 10px;
+}

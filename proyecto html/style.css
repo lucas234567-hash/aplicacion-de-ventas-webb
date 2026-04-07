@@ -1,0 +1,72 @@
+/* style.css */
+
+/* Estilo general */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Contenedor principal */
+.container {
+  background-color: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 350px;
+}
+
+/* Títulos */
+h1, h2 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+/* Botón */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4facfe;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #00c6fb;
+}
+
+/* Página de bienvenida */
+.bienvenida {
+  font-size: 20px;
+  color: #444;
+  margin-top: 20px;
+}
+
+/* Mensaje de bienvenida */
+.bienvenida {
+  font-size: 20px;
+  color: #006d77; /* verde pastel más oscuro */
+  margin-top: 20px;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Apartado de Compras</title>
+</head>
+<body>
+  <h1>Apartado de Compras</h1>
+
+  <div>
+    <h2>Producto 1</h2>
+    <p>$25.00</p>
+    <button onclick="registrarCompra('Producto 1')">Comprar</button>
+  </div>
+
+  <div>
+    <h2>Producto 2</h2>
+    <p>$40.00</p>
+    <button onclick="registrarCompra('Producto 2')">Comprar</button>
+  </div>
+
+  <div>
+    <h2>Producto 3</h2>
+    <p>$15.00</p>
+    <button onclick="registrarCompra('Producto 3')">Comprar</button>
+  </div>
+
+  <p><a href="ventas.html">Ver resumen de ventas</a></p>
+
+  <script>
+    function registrarCompra(producto) {
+      // Recuperar compras previas
+      let compras = JSON.parse(localStorage.getItem("compras")) || {};
+
+      // Sumar cantidad
+      compras[producto] = (compras[producto] || 0) + 1;
+
+      // Guardar en localStorage
+      localStorage.setItem("compras", JSON.stringify(compras));
+
+      alert("Has comprado: " + producto);
+    }
+  </script>
+</body>
+</html>
+
+
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Resumen de Ventas</title>
+</head>
+<body>
+  <h1>Resumen de Ventas</h1>
+  <ul id="listaVentas"></ul>
+
+  <script>
+    // Recuperar compras desde localStorage
+    let compras = JSON.parse(localStorage.getItem("compras")) || {};
+    let lista = document.getElementById("listaVentas");
+
+    for (const producto in compras) {
+      let item = document.createElement("li");
+      item.textContent = producto + ": " + compras[producto] + " vendidos";
+      lista.appendChild(item);
+    }
+  </script>
+</body>
+</html>

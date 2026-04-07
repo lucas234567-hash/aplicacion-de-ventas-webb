@@ -1,0 +1,39 @@
+<!-- formulario.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Inicio de Sesión</title>
+  <link rel="stylesheet" a href="style.css">
+</head>
+<body>
+  <h2>Iniciar Sesión</h2>
+  <form id="loginForm">
+    <label for="usuario">Usuario:</label>
+    <input type="text" id="usuario" name="usuario" required><br><br>
+
+    <label for="clave">Contraseña:</label>
+    <input type="password" id="clave" name="clave" required><br><br>
+
+    <button type="submit">Entrar</button>
+  </form>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", function(event) {
+      event.preventDefault(); // evita que se recargue la página
+
+      // Aquí podrías validar usuario y contraseña
+      const usuario = document.getElementById("usuario").value;
+      const clave = document.getElementById("clave").value;
+
+      if(usuario === "lucas" && clave === "2707"){ 
+        // Redirige al apartado de bienvenida
+        window.location.href = "inex.html";
+      } else {
+        alert("Usuario o contraseña incorrectos");
+      }
+    });
+  </script>
+</body>
+</html>
+
